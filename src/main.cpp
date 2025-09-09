@@ -394,7 +394,7 @@ void loop()
  /* if (millis() > 5000 && gps.charsProcessed() < 10)
     Serial.println(F("No GPS data received: check wiring"));*/
 }
-
+//--------------------------------------------
 
 void buildPacket(uint8_t txBuffer[9])
 {
